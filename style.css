@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  height: 100vh;
+  background: #143b57;
+  background: linear-gradient(90deg, rgba(20, 59, 87, 1) 12%, rgba(16, 107, 71, 1) 50%, rgba(72, 112, 135, 1) 100%, rgba(0, 0, 0, 1) 100%);
+  animation: zoomBg 10s ease-in-out infinite alternate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.out {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.output,
+.output1 i {
+  font-size: 50px;
+  color: white;
+}
+
+
+@keyframes zoomBg {
+  from {
+    background-size: 100%;
+  }
+
+  to {
+    background-size: 115%;
+  }
+}
+
+
+.masked-text {
+    font-size: 4em;
+    font-weight: bold;
+    color: transparent;
+    background-image: url('https://images.unsplash.com/photo-1732535725600-f805d8b33c9c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); 
+    background-size: 200%; /* Enlarged for smooth animation */
+    background-position: 0 50%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-background 5s infinite alternate linear;
+}
+
+@keyframes animate-background {
+    0% {
+        background-position: 0 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+
+
+.content {
+  background: rgba(34, 34, 34, 0.6);
+  padding: 40px 60px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.282);
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content:hover {
+  /* Scale up slightly on hover */
+  transform: scale(1.03);
+  /* Increase shadow for depth */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* .content h1 {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 20px;
+  animation: zoomBg 10s ease-in-out infinite alternate;
+} */
+
+.content button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.content button:hover {
+  background: #e69900;
+  transform: scale(1.1);
+}
